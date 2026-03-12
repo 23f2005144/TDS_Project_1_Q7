@@ -1,0 +1,9 @@
+{
+  "prompt": "A museum-grade, authentic 14th-century French Gothic historiated initial illumination on aged, cockled animal vellum with visible skin grain and slight paint flaking. The composition follows the rigid spatial logic of the Psalter of St. Louis, using flat horizontal registers and organic, hand-drawn ink lines that show slight natural variations in weight. Inside the initial, the upper 'origin' register shows a large, dense cluster of three diverse figures (a monk, a knight, and a peasant) huddled in a single wide arch. Below, the 'Curse' is a massive, sprawling grid of hundreds of tiny, individual Gothic lancet niches. Each stone arch is hand-ruled and slightly unique, avoiding mechanical repetition. Within this vast, flat architectural labyrinth, the three figures appear again but are now tiny, diverse, and separated by vast, empty gold-leaf chambers, depicting total isolation. The palette is strictly matte lapis lazuli, dull vermilion, and lead-tin yellow. Backgrounds are flat burnished gold with hand-punched pointillé patterns. Intricate marginalia includes bird drolleries and vine-work. No 3D depth, no digital perfection, no text.",
+  "model": "DALL·E 3",
+  "concept": "Curse of Dimensionality",
+  "tradition_name": "French Gothic Illuminated Manuscript",
+  "tradition_period": "14th Century",
+  "tradition_approach": "I utilized flat registers and hand-ruled architectural tracery to avoid mechanical rigidity. Hierarchical scale and diverse character types (monk, knight, peasant) authentically represent data point variance and isolation within the compartmentalized spatial grammar of Gothic illumination.",
+  "publish": true
+}
